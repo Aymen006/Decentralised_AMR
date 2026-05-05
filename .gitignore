@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Large/generated experiment outputs
+results/
+ray_results/
+wandb/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.mp4
+*.gif
+
+# Logs
+*.log
+
+# Environment secrets
+.env
